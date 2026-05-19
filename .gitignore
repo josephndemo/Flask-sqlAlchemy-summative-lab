@@ -1,0 +1,21 @@
+# Virtual environments
+venv/
+env/
+serverenv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Database
+instance/
+*.db
+
+# Environment variables
+.env
+
+# Mac
+.DS_Store
+
+# Flask migrations
+migrations/
